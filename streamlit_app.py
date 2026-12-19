@@ -30,51 +30,46 @@ CUSTOM_CSS = r"""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
 :root { color-scheme: dark; }
-html, body, [class*="st-"], [data-testid="stAppViewContainer"] { font-family:'DM Sans',sans-serif; }
-.stApp { background: radial-gradient(ellipse at 72% 8%, rgba(106,48,132,.32), transparent 42%), linear-gradient(135deg,#100b15,#09080d 62%,#160d1d) !important; color:#f4eff8 !important; }
-[data-testid="stAppViewContainer"] { background:transparent !important; }
-[data-testid="stHeader"] { background:rgba(9,8,13,.92) !important; }
-[data-testid="stHeader"] * { color:#eee6f5 !important; }
+.stApp { background: radial-gradient(ellipse at 72% 8%, rgba(106,48,132,.32), transparent 42%), linear-gradient(135deg,#100b15,#09080d 62%,#160d1d); color:#f4eff8; font-family:'DM Sans',sans-serif; }
+.stAppHeader, header[data-testid="stHeader"] { background:rgba(9,7,13,.92) !important; }
+[data-testid="stSidebar"] { background:#050507; border-right:1px solid #302638; }
+[data-testid="stSidebar"] > div:first-child { padding:1.25rem 1rem 1.5rem; }
+[data-testid="stSidebar"] * { color:#eee7f5; }
+[data-testid="stSidebar"] .brand { display:flex; align-items:center; gap:11px; margin:0 0 1.15rem .05rem; padding:.25rem 0; color:#fff; font-size:1.38rem; font-weight:700; letter-spacing:-.3px; line-height:1.2; }
+.brand-mark { display:inline-flex; flex:0 0 42px; width:42px; height:42px; border-radius:50%; align-items:center; justify-content:center; color:#fff; background:radial-gradient(circle at 30% 25%,#f4d9ff,#bd83ff 38%,#6b39a8 72%,#24133b); box-shadow:0 0 18px rgba(168,85,247,.5),inset -5px -6px 10px rgba(0,0,0,.25); font-size:1.25rem; }
+[data-testid="stSidebar"] .stButton > button { min-height:2.65rem; border-radius:13px; border:1px solid #60456e; background:linear-gradient(110deg,#211629,#2a1b35); color:#f5eaff !important; font-weight:600; }
+[data-testid="stSidebar"] .stButton > button:hover { border-color:#c084fc; background:#342044; }
+.sidebar-label { color:#9f91aa; font-size:.72rem; font-weight:700; letter-spacing:.09em; margin:.25rem 0 .6rem; }
+.sidebar-nav { color:#e8deef; font-size:.94rem; line-height:2.25; }
+.sidebar-project { color:#f4edf8; font-size:1rem; font-weight:700; line-height:1.45; margin:.25rem 0 .35rem; }
+.sidebar-subtitle { color:#a99daf; font-size:.82rem; margin-bottom:.8rem; }
+.config-card { border:1px solid #493653; background:linear-gradient(145deg,#17101e,#100c15); border-radius:13px; padding:13px 14px; margin:.4rem 0 1.1rem; }
+.config-title { color:#e9d8f7; font-size:.83rem; font-weight:700; letter-spacing:.06em; margin-bottom:10px; }
+.config-row { display:flex; justify-content:space-between; gap:8px; padding:6px 0; border-bottom:1px solid rgba(160,130,180,.14); color:#bcaec8; font-size:.76rem; }
+.config-row:last-child { border-bottom:0; }
+.config-row b { color:#f4eafa; font-weight:600; text-align:right; }
 .block-container { max-width:1200px; padding-top:1.3rem; padding-bottom:2rem; }
-/* Explicit high-contrast text colors: Streamlit's default theme must not turn text dark. */
-.stApp, .stApp p, .stApp span, .stApp label, .stApp li, .stApp small,
-.stApp [data-testid="stMarkdownContainer"], .stApp [data-testid="stMarkdownContainer"] p,
-.stApp [data-testid="stMarkdownContainer"] li, .stApp [data-testid="stMarkdownContainer"] strong,
-.stApp [data-testid="stCaptionContainer"], .stApp [data-testid="stText"] {
-  color:#eee7f4 !important;
-}
-.stApp h1, .stApp h2, .stApp h3, .stApp h4 { color:#fff7ff !important; }
-.stApp a { color:#c99aff !important; text-decoration:underline; }
-.topline { display:flex; justify-content:space-between; align-items:center; color:#e0d4e8 !important; font-size:.85rem; margin-bottom:2rem; }
-.brand { font-size:1.25rem; font-weight:700; color:#fff !important; letter-spacing:.2px; }
-.brand-mark { display:inline-flex; width:32px; height:32px; border-radius:50%; align-items:center; justify-content:center; margin-right:9px; color:#180e20 !important; background:linear-gradient(135deg,#fff,#bd8cff 55%,#57318f); }
+.topline { display:flex; justify-content:space-between; align-items:center; color:#cfc3d8; font-size:.85rem; margin-bottom:2rem; }
 .hero { text-align:center; padding:4.2rem 1rem 2rem; }
 .orb { width:74px; height:74px; border-radius:50%; margin:0 auto 1.4rem; background:radial-gradient(circle at 32% 25%,#f6d7ff 0%,#c77bff 15%,#6c35a7 43%,#25235d 74%,#15102a 100%); box-shadow:0 0 24px #9e45e7,0 0 65px rgba(147,52,205,.38),inset -9px -10px 18px rgba(0,0,0,.5),inset 5px 4px 10px rgba(255,255,255,.42); }
-.hero h1 { color:#fff7ff !important; font-size:2rem; font-weight:500; letter-spacing:-.7px; margin:0 0 .55rem; }
-.hero p { color:#c9bbd2 !important; font-size:.95rem; }
-.feature { min-height:125px; padding:17px; border:1px solid #493752; border-radius:15px; background:linear-gradient(145deg,rgba(34,23,43,.98),rgba(15,11,20,.98)); }
-.feature .ico { color:#d8b2ff !important; font-size:1.3rem; margin-bottom:8px; }
-.feature strong { color:#fff5ff !important; font-size:.95rem; }
-.feature p { color:#c9bbd2 !important; font-size:.78rem; line-height:1.5; margin:.45rem 0 0; }
-/* Sidebar and expander */
-[data-testid="stSidebar"] { background:#050507 !important; border-right:1px solid #35283e; }
-[data-testid="stSidebar"] * { color:#eee7f4 !important; }
-[data-testid="stSidebar"] [data-testid="stExpander"] details,
-[data-testid="stSidebar"] [data-testid="stExpander"] details summary,
-[data-testid="stSidebar"] [data-testid="stExpander"] details summary:hover {
-  background:#17101d !important; color:#fff5ff !important; border:1px solid #493752 !important;
-}
-[data-testid="stSidebar"] [data-testid="stExpander"] [data-testid="stExpanderDetails"] { background:#100b15 !important; }
-[data-testid="stSidebar"] code, .stApp code { color:#f0d9ff !important; background:#2a1d33 !important; }
-/* Chat, input and buttons */
-div[data-testid="stChatMessage"] { background:rgba(17,12,22,.92) !important; border:1px solid #493752 !important; border-radius:15px; }
-div[data-testid="stChatMessage"] p, div[data-testid="stChatMessage"] li { color:#f2eaf7 !important; }
-.stChatInput textarea, .stTextInput input, .stTextArea textarea { color:#fff !important; background:#1b1421 !important; }
-.stChatInput textarea::placeholder, .stTextInput input::placeholder, .stTextArea textarea::placeholder { color:#bbaec5 !important; opacity:1 !important; }
-.stButton > button, .stDownloadButton > button { border-radius:20px; border:1px solid #62466f; background:#21162a; color:#f4eafa !important; }
-.stButton > button:hover, .stDownloadButton > button:hover { border-color:#c084fc; color:#fff !important; background:#30203d; }
-[data-testid="stAlert"] p { color:#fff !important; }
-hr { border-color:#493752 !important; }
+.hero h1 { color:#f5eff9; font-size:2rem; font-weight:600; letter-spacing:-.7px; margin:0 0 .55rem; }
+.hero p { color:#c1b4cb; font-size:.95rem; }
+.feature { min-height:125px; padding:17px; border:1px solid #493653; border-radius:15px; background:linear-gradient(145deg,rgba(32,22,40,.98),rgba(15,11,20,.96)); }
+.feature .ico { color:#d6a8ff; font-size:1.3rem; margin-bottom:8px; }
+.feature strong { color:#f7f0fb; font-size:.95rem; }
+.feature p { color:#c7bacf; font-size:.78rem; line-height:1.5; margin:.45rem 0 0; }
+div[data-testid="stChatMessage"] { background:rgba(24,16,31,.94); border:1px solid #493653; border-radius:15px; color:#f4edf8; }
+div[data-testid="stChatMessage"] p, div[data-testid="stChatMessage"] li { color:#f4edf8; }
+/* Keep the composer dark instead of the default white Streamlit footer. */
+div[data-testid="stBottom"], div[data-testid="stBottom"] > div, .stBottomBlockContainer { background:rgba(9,7,13,.98) !important; }
+div[data-testid="stChatInput"] { background:#211629 !important; border:1px solid #674b78 !important; border-radius:15px !important; box-shadow:0 0 0 1px rgba(192,132,252,.08); }
+div[data-testid="stChatInput"] textarea { background:transparent !important; color:#fff !important; -webkit-text-fill-color:#fff !important; caret-color:#d8b4fe !important; }
+div[data-testid="stChatInput"] textarea::placeholder { color:#c5b4d1 !important; -webkit-text-fill-color:#c5b4d1 !important; opacity:1 !important; }
+div[data-testid="stChatInput"] button { background:#8b5cf6 !important; color:#fff !important; border:0 !important; border-radius:10px !important; }
+div[data-testid="stChatInput"] button:hover { background:#a78bfa !important; }
+.stButton > button { border-radius:20px; border:1px solid #60456e; background:#211629; color:#f4eafa !important; }
+.stButton > button:hover { border-color:#c084fc; color:#fff !important; background:#342044; }
+hr { border-color:#302638; }
 footer {visibility:hidden;}
 </style>
 """
@@ -209,24 +204,22 @@ def answer_question(agent, history: list[dict[str, str]], question: str) -> str:
 
 # Sidebar
 with st.sidebar:
-    st.markdown('<div class="brand"><span class="brand-mark">✦</span>Sunwise</div>', unsafe_allow_html=True)
+    st.markdown('<div class="brand"><span class="brand-mark">✦</span><span>Sunwise</span></div>', unsafe_allow_html=True)
     if st.button("＋  New Chat", use_container_width=True):
         st.session_state.messages = []
         st.rerun()
-    st.caption("WORKSPACE")
-    st.markdown("◉  Chat")
-    st.markdown("▤  Product Catalog")
-    st.markdown("▧  RAG Sources")
+    st.markdown('<div class="sidebar-label">WORKSPACE</div><div class="sidebar-nav">◉ &nbsp; Chat<br>▤ &nbsp; Product Catalog<br>▧ &nbsp; RAG Sources</div>', unsafe_allow_html=True)
     st.divider()
-    st.caption("PROJECT")
-    st.markdown("**Sunscreen Knowledge Assistant**")
-    st.caption("Agentic AI · RAG Workspace")
-    with st.expander("Configuration"):
-        st.write(f"Chat model: `{CHAT_MODEL}`")
-        st.write(f"Embedding model: `{EMBEDDING_MODEL}`")
-        st.write("Vector database: `FAISS`")
-        st.write(f"Indexed product limit: `{N_DOCS_TO_EMBED}` documents")
-        st.write("Data source: MHS BLOOM sunscreen catalog")
+    st.markdown('<div class="sidebar-label">PROJECT</div><div class="sidebar-project">Sunscreen Knowledge Assistant</div><div class="sidebar-subtitle">Agentic AI · RAG Workspace</div>', unsafe_allow_html=True)
+    st.markdown(
+        '<div class="config-card"><div class="config-title">CONFIGURATION</div>'
+        f'<div class="config-row"><span>Chat model</span><b>{CHAT_MODEL}</b></div>'
+        f'<div class="config-row"><span>Embedding</span><b>{EMBEDDING_MODEL}</b></div>'
+        '<div class="config-row"><span>Vector database</span><b>FAISS</b></div>'
+        f'<div class="config-row"><span>Indexed products</span><b>{N_DOCS_TO_EMBED}</b></div>'
+        '<div class="config-row"><span>Data source</span><b>MHS BLOOM</b></div></div>',
+        unsafe_allow_html=True,
+    )
     st.markdown("---")
     st.markdown("**✧ Powered by Gemini**")
     st.caption("FAISS retrieval · MHS BLOOM catalog · Source-grounded answers")

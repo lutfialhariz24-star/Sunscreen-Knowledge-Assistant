@@ -1,8 +1,1 @@
-STREAMLIT CONTRAST FIX
-
-Upload these files to the root of your existing GitHub repository:
-1. streamlit_app.py (replace the existing file)
-2. requirements.txt (keep/replace with this version)
-
-Do not upload API keys. Keep GOOGLE_API_KEY in Streamlit Community Cloud > App settings > Secrets.
-After committing the changes, Streamlit Community Cloud should redeploy automatically.
+Upload these two files to your GitHub repository, replacing streamlit_app.py and requirements.txt. Commit changes. Streamlit Community Cloud will redeploy automatically.
