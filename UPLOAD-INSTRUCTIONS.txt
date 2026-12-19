@@ -1,0 +1,8 @@
+UPLOAD KE GITHUB
+1. Upload streamlit_app.py ke root repository.
+2. Upload requirements.txt dan pilih Replace jika diminta (file lama diganti).
+3. Jangan hapus app.py; Streamlit Community Cloud akan menjalankan streamlit_app.py yang dipilih sebagai entrypoint.
+4. Di Streamlit Community Cloud, pilih repository, branch main, file path streamlit_app.py.
+5. Di Advanced settings > Secrets, masukkan:
+   GOOGLE_API_KEY = "API_KEY_GEMINI_BARU_MILIKMU"
+6. Jangan masukkan API key ke GitHub atau membagikannya lewat screenshot.
