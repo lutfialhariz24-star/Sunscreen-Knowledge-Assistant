@@ -1,1 +1,7 @@
-Upload these two files to your GitHub repository, replacing streamlit_app.py and requirements.txt. Commit changes. Streamlit Community Cloud will redeploy automatically.
+SUNSCREEN KNOWLEDGE ASSISTANT - CHAT INPUT COLOR FIX
+
+1. Upload streamlit_app.py to the existing GitHub repository and replace the old file.
+2. Commit the change. Streamlit Community Cloud should redeploy automatically.
+3. No need to replace requirements.txt for this CSS-only fix.
+
+The chat input now has a white background, dark typed text, muted placeholder text, and a purple send button.

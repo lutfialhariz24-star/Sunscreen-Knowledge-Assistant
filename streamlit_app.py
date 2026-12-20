@@ -62,9 +62,15 @@ div[data-testid="stChatMessage"] { background:rgba(24,16,31,.94); border:1px sol
 div[data-testid="stChatMessage"] p, div[data-testid="stChatMessage"] li { color:#f4edf8; }
 /* Keep the composer dark instead of the default white Streamlit footer. */
 div[data-testid="stBottom"], div[data-testid="stBottom"] > div, .stBottomBlockContainer { background:rgba(9,7,13,.98) !important; }
-div[data-testid="stChatInput"] { background:#211629 !important; border:1px solid #674b78 !important; border-radius:15px !important; box-shadow:0 0 0 1px rgba(192,132,252,.08); }
-div[data-testid="stChatInput"] textarea { background:transparent !important; color:#fff !important; -webkit-text-fill-color:#fff !important; caret-color:#d8b4fe !important; }
-div[data-testid="stChatInput"] textarea::placeholder { color:#c5b4d1 !important; -webkit-text-fill-color:#c5b4d1 !important; opacity:1 !important; }
+/* Chat composer: light input surface with dark, readable typed text. */
+div[data-testid="stChatInput"] { background:#ffffff !important; border:1px solid #a879d8 !important; border-radius:15px !important; box-shadow:0 0 0 1px rgba(192,132,252,.10); }
+div[data-testid="stChatInput"] > div,
+div[data-testid="stChatInput"] div[data-baseweb="textarea"],
+div[data-testid="stChatInput"] div[data-baseweb="base-input"] { background:#ffffff !important; }
+div[data-testid="stChatInput"] textarea,
+div[data-testid="stChatInput"] textarea[data-testid="stChatInputTextArea"] { background:#ffffff !important; color:#241b2b !important; -webkit-text-fill-color:#241b2b !important; caret-color:#7c3aed !important; }
+div[data-testid="stChatInput"] textarea::placeholder,
+div[data-testid="stChatInput"] textarea[data-testid="stChatInputTextArea"]::placeholder { color:#756b7d !important; -webkit-text-fill-color:#756b7d !important; opacity:1 !important; }
 div[data-testid="stChatInput"] button { background:#8b5cf6 !important; color:#fff !important; border:0 !important; border-radius:10px !important; }
 div[data-testid="stChatInput"] button:hover { background:#a78bfa !important; }
 .stButton > button { border-radius:20px; border:1px solid #60456e; background:#211629; color:#f4eafa !important; }
